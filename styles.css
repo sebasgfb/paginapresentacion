@@ -272,8 +272,9 @@ main {
 }
 
 .portrait {
-  width: 7.6rem;
-  height: 7.6rem;
+  /* Match the two-line name: font-size × line-height 0.92 × 2 lines. */
+  width: calc(clamp(3.4rem, 8vw, 6.4rem) * 1.84);
+  height: calc(clamp(3.4rem, 8vw, 6.4rem) * 1.84);
   flex: none;
   overflow: hidden;
   border-radius: 50%;
