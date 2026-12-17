@@ -271,10 +271,11 @@ main {
 
 .portrait {
   margin: 0;
-  border-radius: calc(var(--radius) + 6px);
+  width: min(100%, 15.5rem);
+  border-radius: 1.15rem;
   overflow: hidden;
   background: var(--forest-deep);
-  box-shadow: var(--shadow);
+  box-shadow: 0 10px 24px rgba(18, 22, 20, 0.08);
   border: 1px solid rgba(18, 22, 20, 0.08);
 }
 
@@ -789,7 +790,7 @@ main {
   }
 
   .portrait {
-    max-width: 22rem;
+    width: min(100%, 12.5rem);
   }
 
   .job {
