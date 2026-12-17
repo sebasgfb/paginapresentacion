@@ -93,7 +93,7 @@ svg {
 }
 
 .hero-copy,
-.hero-side {
+.hero-card {
   min-width: 0;
 }
 
@@ -258,34 +258,37 @@ main {
 
 .hero {
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 2.2rem;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 2.4rem;
   align-items: center;
-  padding: 3.6rem 0 3.2rem;
+  padding: 3.8rem 0 3.4rem;
 }
 
-.hero-side {
-  display: grid;
-  gap: 1rem;
+.hero-identity {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  margin-top: 0.7rem;
 }
 
 .portrait {
-  margin: 0;
-  width: min(100%, 15.5rem);
-  border-radius: 1.15rem;
+  width: 7.6rem;
+  height: 7.6rem;
+  flex: none;
   overflow: hidden;
+  border-radius: 50%;
   background: var(--forest-deep);
-  box-shadow: 0 10px 24px rgba(18, 22, 20, 0.08);
-  border: 1px solid rgba(18, 22, 20, 0.08);
+  border: 3px solid var(--cream);
+  box-shadow: 0 8px 20px rgba(18, 22, 20, 0.1);
 }
 
 .portrait img {
   display: block;
   width: 100%;
-  height: auto;
-  aspect-ratio: 800 / 952;
+  height: 100%;
+  max-width: none;
   object-fit: cover;
-  object-position: center top;
+  object-position: 50% 16%;
 }
 
 .eyebrow,
@@ -300,7 +303,7 @@ main {
 }
 
 .hero h1 {
-  margin-top: 0.7rem;
+  margin-top: 0;
   font-size: clamp(3.4rem, 8vw, 6.4rem);
   font-weight: 600;
   letter-spacing: -0.045em;
@@ -789,8 +792,17 @@ main {
     gap: 1.4rem;
   }
 
+  .hero-identity {
+    gap: 0.85rem;
+  }
+
   .portrait {
-    width: min(100%, 12.5rem);
+    width: 5.6rem;
+    height: 5.6rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.5rem, 12vw, 3.4rem);
   }
 
   .job {

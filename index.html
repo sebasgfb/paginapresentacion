@@ -11,7 +11,7 @@
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="preload" href="./fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="./styles.css?v=20261217-2" />
+    <link rel="stylesheet" href="./styles.css?v=20261217-3" />
   </head>
   <body>
     <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -52,10 +52,21 @@
       <section class="hero" aria-labelledby="nombre">
         <div class="hero-copy">
           <p class="eyebrow">Presentación personal</p>
-          <h1 id="nombre">
-            Sebastián
-            <span>Fernández</span>
-          </h1>
+          <div class="hero-identity">
+            <span class="portrait">
+              <img
+                src="./img/sebastian-fernandez.jpg"
+                width="800"
+                height="952"
+                alt="Sebastián Fernández"
+                style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 16%;"
+              />
+            </span>
+            <h1 id="nombre">
+              Sebastián
+              <span>Fernández</span>
+            </h1>
+          </div>
           <p class="hero-full">Sebastián Gabriel Fernández Barrios</p>
           <p class="hero-lead">
             Ingeniero Informático apasionado por la tecnología, con una fuerte
@@ -68,40 +79,28 @@
           </div>
         </div>
 
-        <div class="hero-side">
-          <figure class="portrait">
-            <img
-              src="./img/sebastian-fernandez.jpg"
-              width="800"
-              height="952"
-              alt="Sebastián Fernández"
-              style="width: 100%; height: auto; max-width: 100%;"
-            />
-          </figure>
-
-          <aside class="hero-card" aria-label="Datos de contacto">
-            <p class="card-kicker">Ahora</p>
-            <p class="card-title">Paracan</p>
-            <p class="card-text">
-              Monitoreo y mantenimiento de infraestructura en un centro de datos de
-              criptominería, desde diciembre de 2024.
-            </p>
-            <dl class="card-meta">
-              <div>
-                <dt>Correo</dt>
-                <dd><a href="mailto:sebasgfb1225@gmail.com">sebasgfb1225@gmail.com</a></dd>
-              </div>
-              <div>
-                <dt>Teléfono</dt>
-                <dd><a href="tel:0976446728">0976446728</a></dd>
-              </div>
-              <div>
-                <dt>Idiomas</dt>
-                <dd>Castellano, guaraní e inglés</dd>
-              </div>
-            </dl>
-          </aside>
-        </div>
+        <aside class="hero-card" aria-label="Datos de contacto">
+          <p class="card-kicker">Ahora</p>
+          <p class="card-title">Paracan</p>
+          <p class="card-text">
+            Monitoreo y mantenimiento de infraestructura en un centro de datos de
+            criptominería, desde diciembre de 2024.
+          </p>
+          <dl class="card-meta">
+            <div>
+              <dt>Correo</dt>
+              <dd><a href="mailto:sebasgfb1225@gmail.com">sebasgfb1225@gmail.com</a></dd>
+            </div>
+            <div>
+              <dt>Teléfono</dt>
+              <dd><a href="tel:0976446728">0976446728</a></dd>
+            </div>
+            <div>
+              <dt>Idiomas</dt>
+              <dd>Castellano, guaraní e inglés</dd>
+            </div>
+          </dl>
+        </aside>
       </section>
 
       <section class="section" id="sobre-mi" aria-labelledby="titulo-sobre">
@@ -307,6 +306,6 @@
       <p>Coronel Bogado, Itapúa, Paraguay</p>
     </footer>
 
-    <script src="./script.js?v=20261217-2"></script>
+    <script src="./script.js?v=20261217-3"></script>
   </body>
 </html>
