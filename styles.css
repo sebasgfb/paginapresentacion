@@ -89,6 +89,12 @@ body {
 img,
 svg {
   max-width: 100%;
+  height: auto;
+}
+
+.hero-copy,
+.hero-side {
+  min-width: 0;
 }
 
 a {
