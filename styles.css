@@ -288,7 +288,7 @@ main {
   height: 100%;
   max-width: none;
   object-fit: cover;
-  object-position: 50% 16%;
+  object-position: center;
 }
 
 .eyebrow,
